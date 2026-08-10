@@ -13,4 +13,6 @@ The preserved product behavior is:
 The old duplicate converter core was intentionally not copied. The GUI adapter
 in `src/gui_batch.py` calls the same `src/pdf2md.py::convert_pdf` implementation
 as the CLI, so fixes to extraction, tables, and OCR apply to both interfaces.
-The original Git history remains recoverable from the archived source repo.
+The original Git history remains recoverable from
+[`zhuhe-archive/pdf2md-gui`](https://github.com/zhuhe-archive/pdf2md-gui).
+Restore writes with `gh repo unarchive zhuhe-archive/pdf2md-gui --yes`.
