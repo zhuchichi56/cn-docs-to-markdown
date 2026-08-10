@@ -37,6 +37,15 @@ python src/office2md.py input.docx output.md       # DOC/DOCX/PPTX
 python -m src.batch /path/to/docs /path/to/output --workers 8 --ocr
 ```
 
+**图形界面：**
+```bash
+python src/pdf2md_gui.py
+```
+
+Windows 用户也可从 Releases 下载由 GitHub Actions 构建的单文件 GUI。
+CLI 与 GUI 共用 `src/pdf2md.py` 转换核心；GUI 保留成功、需 OCR、错误三类
+输出目录及总报告，并可勾选 RapidOCR。
+
 `--ocr` 自动检测扫描页（无文字层）并跑 OCR，普通 PDF 不受影响。
 
 ## 实测结果
